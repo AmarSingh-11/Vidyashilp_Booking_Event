@@ -25,10 +25,17 @@ pnpm-debug.log*
 dist/
 build/
 
-# Vite
+# Environment variables
+.env
+.env.local
+.env.*.local
 Client/.env
+Server/.env
 
 # OS
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Local Netlify folder
+.netlify

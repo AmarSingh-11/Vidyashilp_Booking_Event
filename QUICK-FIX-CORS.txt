@@ -1,0 +1,40 @@
+🚨 CORS ERROR - QUICK FIX
+
+The backend code is correct, but it needs to be redeployed.
+
+═══════════════════════════════════════════════════════════════
+
+OPTION 1: Railway Dashboard (FASTEST - 2 minutes)
+
+1. Open: https://railway.com/project/1b63323f-1333-487a-b7c3-8ac0c8cb533f
+
+2. Click on your backend service
+
+3. Click "Deployments" tab
+
+4. Find the latest deployment
+
+5. Click the three dots (⋯) → "Redeploy"
+
+6. Wait 1-2 minutes
+
+7. Test: https://delicate-rolypoly-9e3ca2.netlify.app
+
+═══════════════════════════════════════════════════════════════
+
+OPTION 2: Manual Upload (if dashboard doesn't work)
+
+1. Go to Railway dashboard
+2. Click your service
+3. Go to "Settings" → "Source"
+4. Upload the Server folder or connect GitHub
+
+═══════════════════════════════════════════════════════════════
+
+The CORS settings in main.py are CORRECT:
+✅ https://delicate-rolypoly-9e3ca2.netlify.app is included
+
+Just need to redeploy so Railway picks up the changes!
+
+═══════════════════════════════════════════════════════════════
+
